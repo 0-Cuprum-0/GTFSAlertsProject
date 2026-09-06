@@ -1,0 +1,148 @@
+{
+     "timestamp": 1788684522,
+     "alert_list": [
+          {
+               "id": 0,
+               "affected": [
+                    "185"
+               ],
+               "title": "Utrudnienia w kursowaniu linii 185",
+               "url": "https://www.wtp.waw.pl/utrudnienia/2026/09/04/utrudnienia-w-kursowaniu-linii-185-15/"
+          },
+          {
+               "id": 1,
+               "affected": [
+                    "7",
+                    "9",
+                    "22",
+                    "24",
+                    "25",
+                    "127",
+                    "157",
+                    "158",
+                    "159",
+                    "175",
+                    "504",
+                    "507",
+                    "517",
+                    "521",
+                    "N32",
+                    "N35",
+                    "N38",
+                    "N43",
+                    "N85",
+                    "N88"
+               ],
+               "title": "Zakończenie remontu torowiska Al. Jerozolimskie – Most Poniatowskiego – Al. Poniatowskiego",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/08/27/zakonczenie-remontu-torowiska-al-nbspjerozolimskie-most-poniatowskiego-al-nbspponiatowskiego/"
+          },
+          {
+               "id": 2,
+               "affected": [
+                    "123",
+                    "125",
+                    "141",
+                    "142",
+                    "143",
+                    "145",
+                    "148",
+                    "173",
+                    "183",
+                    "188",
+                    "521",
+                    "523",
+                    "702",
+                    "704",
+                    "720",
+                    "722",
+                    "730",
+                    "N03",
+                    "N24"
+               ],
+               "title": "Remont nawierzchni Ronda Wiatraczna",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/09/03/remont-nawierzchni-ronda-wiatraczna/"
+          },
+          {
+               "id": 3,
+               "affected": [
+                    "130",
+                    "165",
+                    "218",
+                    "300",
+                    "331",
+                    "709",
+                    "727",
+                    "729"
+               ],
+               "title": "Remont torowiska w ul. Puławskiej – etap III",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/08/28/remont-torowiska-w-ul-pulawskiej-etap-iii/"
+          },
+          {
+               "id": 4,
+               "affected": [
+                    "139",
+                    "239",
+                    "251",
+                    "519",
+                    "N50"
+               ],
+               "title": "Prace drogowe w ulicy Przyczółkowej",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/07/03/prace-drogowe-w-ulicy-przyczolkowej/"
+          },
+          {
+               "id": 5,
+               "affected": [
+                    "17",
+                    "19",
+                    "174"
+               ],
+               "title": "Remont torowiska w Al. Niepodległości",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/06/12/remont-torowiska-w-al-nbspniepodleglosci/"
+          },
+          {
+               "id": 6,
+               "affected": [
+                    "800"
+               ],
+               "title": "Funkcjonowanie linii 800 w 2026 roku",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/04/09/funkcjonowanie-linii-800-w-2026-roku/"
+          },
+          {
+               "id": 7,
+               "affected": [
+                    "112",
+                    "122",
+                    "177",
+                    "189",
+                    "190",
+                    "249",
+                    "743",
+                    "N42"
+               ],
+               "title": "Remont zatoki na przystanku CZŁUCHOWSKA 03",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/09/04/remont-zatoki-na-przystanku-czluchowskanbsp03/"
+          },
+          {
+               "id": 8,
+               "affected": [
+                    "800"
+               ],
+               "title": "Niedzielne wydłużenie linii 800 do Pociechy",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/09/03/niedzielne-wydluzenie-linii-800-do-pociechy-2/"
+          },
+          {
+               "id": 9,
+               "affected": [
+                    "3",
+                    "4",
+                    "6",
+                    "20",
+                    "23",
+                    "28",
+                    "509"
+               ],
+               "title": "Niedzielne wyłączenie ruchu tramwajowego w ulicy Targowej",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/09/03/niedzielne-wylaczenie-ruchu-tramwajowego-w-ulicy-targowej/"
+          }
+     ]
+}
