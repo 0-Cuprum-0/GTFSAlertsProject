@@ -1,43 +1,55 @@
 {
-     "timestamp": 1788684522,
+     "timestamp": 1789505399,
      "alert_list": [
           {
                "id": 0,
                "affected": [
-                    "185"
+                    "14",
+                    "17",
+                    "19",
+                    "33",
+                    "174"
                ],
-               "title": "Utrudnienia w kursowaniu linii 185",
-               "url": "https://www.wtp.waw.pl/utrudnienia/2026/09/04/utrudnienia-w-kursowaniu-linii-185-15/"
+               "title": "Zakończenie remontu torowiska w Al. Niepodległości",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/09/11/zakonczenie-remontu-torowiska-w-al-nbspniepodleglosci/"
           },
           {
                "id": 1,
+               "affected": [
+                    "7",
+                    "22",
+                    "25"
+               ],
+               "title": "Wyłączenia ruchu tramwajowego w Al. Zielenieckiej",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/09/11/wylaczenia-ruchu-tramwajowego-w-al-zielenieckiej/"
+          },
+          {
+               "id": 2,
                "affected": [
                     "7",
                     "9",
                     "22",
                     "24",
                     "25",
-                    "127",
-                    "157",
-                    "158",
-                    "159",
-                    "175",
-                    "504",
                     "507",
-                    "517",
-                    "521",
-                    "N32",
-                    "N35",
-                    "N38",
-                    "N43",
-                    "N85",
-                    "N88"
+                    "521"
                ],
-               "title": "Zakończenie remontu torowiska Al. Jerozolimskie – Most Poniatowskiego – Al. Poniatowskiego",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/08/27/zakonczenie-remontu-torowiska-al-nbspjerozolimskie-most-poniatowskiego-al-nbspponiatowskiego/"
+               "title": "Zakończenie remontu przystanków MOST PONIATOWSKIEGO 03 i 04",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/09/10/zakonczenie-remontu-przystankow-most-poniatowskiego-03-i-04/"
           },
           {
-               "id": 2,
+               "id": 3,
+               "affected": [
+                    "102",
+                    "123",
+                    "173",
+                    "202"
+               ],
+               "title": "Remont ul. Bliskiej",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/09/08/remont-ul-bliskiej/"
+          },
+          {
+               "id": 4,
                "affected": [
                     "123",
                     "125",
@@ -63,12 +75,11 @@
                "url": "https://www.wtp.waw.pl/zmiany/2026/09/03/remont-nawierzchni-ronda-wiatraczna/"
           },
           {
-               "id": 3,
+               "id": 5,
                "affected": [
                     "130",
                     "165",
                     "218",
-                    "300",
                     "331",
                     "709",
                     "727",
@@ -78,71 +89,30 @@
                "url": "https://www.wtp.waw.pl/zmiany/2026/08/28/remont-torowiska-w-ul-pulawskiej-etap-iii/"
           },
           {
-               "id": 4,
-               "affected": [
-                    "139",
-                    "239",
-                    "251",
-                    "519",
-                    "N50"
-               ],
-               "title": "Prace drogowe w ulicy Przyczółkowej",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/07/03/prace-drogowe-w-ulicy-przyczolkowej/"
-          },
-          {
-               "id": 5,
-               "affected": [
-                    "17",
-                    "19",
-                    "174"
-               ],
-               "title": "Remont torowiska w Al. Niepodległości",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/06/12/remont-torowiska-w-al-nbspniepodleglosci/"
-          },
-          {
                "id": 6,
                "affected": [
-                    "800"
+                    "116",
+                    "518"
                ],
-               "title": "Funkcjonowanie linii 800 w 2026 roku",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/04/09/funkcjonowanie-linii-800-w-2026-roku/"
+               "title": "Uroczystość przy ul. Muranowskiej",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/09/15/uroczystosc-przy-ul-nbspmuranowskiej/"
           },
           {
                "id": 7,
                "affected": [
-                    "112",
-                    "122",
-                    "177",
-                    "189",
-                    "190",
-                    "249",
-                    "743",
-                    "N42"
+                    "106",
+                    "157"
                ],
-               "title": "Remont zatoki na przystanku CZŁUCHOWSKA 03",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/04/remont-zatoki-na-przystanku-czluchowskanbsp03/"
+               "title": "Zmiana lokalizacji przystanku MENNICA 53",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/09/15/zmiana-lokalizacji-przystanku-mennica-53/"
           },
           {
                "id": 8,
                "affected": [
-                    "800"
+                    "115"
                ],
-               "title": "Niedzielne wydłużenie linii 800 do Pociechy",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/03/niedzielne-wydluzenie-linii-800-do-pociechy-2/"
-          },
-          {
-               "id": 9,
-               "affected": [
-                    "3",
-                    "4",
-                    "6",
-                    "20",
-                    "23",
-                    "28",
-                    "509"
-               ],
-               "title": "Niedzielne wyłączenie ruchu tramwajowego w ulicy Targowej",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/03/niedzielne-wylaczenie-ruchu-tramwajowego-w-ulicy-targowej/"
+               "title": "Przywrócenie podstawowej lokalizacji przystanku ZBÓJNOGÓRSKA 02",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/09/15/przywrocenie-podstawowej-lokalizacji-przystanku-zbojnogorskanbsp02/"
           }
      ]
 }

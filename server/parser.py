@@ -24,6 +24,8 @@ def checkFields(response,feed):
                 #print("Feed fetched and has all the fields nessesary")
 
 
+
+
 def constructAlertsList(feed, alerts, alert_keys, alerts_keys):
     alerts["timestamp"] = feed.header.timestamp
     alerts["alert_list"] = []
@@ -82,7 +84,6 @@ if response != False:
 
 else:
         print("There is an error while fetching.")
-
 
 
 

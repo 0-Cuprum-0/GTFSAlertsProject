@@ -1,5 +1,5 @@
 {
-  description = "Dev env for python";
+  description = "Dev env for micropython";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
@@ -23,7 +23,17 @@
 	      requests
 	      micropython
 	      esptool
-
+		adafruit-ampy
+		twine
+		#python-semantic-release
+		wheel
+		certifi# not directly required, pinned by Snyk to avoid a vulnerability
+		cryptography# not directly required, pinned by Snyk to avoid a vulnerability
+		pygments# not directly required, pinned by Snyk to avoid a vulnerability
+		requests# not directly required, pinned by Snyk to avoid a vulnerability
+		setuptools# not directly required, pinned by Snyk to avoid a vulnerability
+		urllib3# not directly required, pinned by Snyk to avoid a vulnerability
+		zipp# not directly required, pinned by Snyk to avoid a vulnerability
 	
     ]))  
 
