@@ -1,15 +1,33 @@
-from connect_funcs import connect_wifi, fetch_data , log_screen, udp_receive, compare_tms
+from connect_funcs import connect_wifi, fetch_data , log_screen, udp_receive,  are_equal
 import wifi_data
 
 
-if connect_wifi():
+try:
+    connect_wifi()
+except Exception as e :
+    print(str(e))
+finally:
     log_screen("Connected to wifi")
-else:
-    print("didnt work")
-    
+
+
+
+#
+#if connect_wifi():
+#    log_screen("Connected to wifi")
+#else:
+#    print("didnt work")
+#    
 
 while True:
     received_msg, addr = udp_receive()
-    compare_tms(received_msg, addr)  
-    
+    if are_equal(received_msg):
+        try:
+            print("Starting to fetch data")
+            fetch_data("http://" + addr + ":8000/data")
+            print("Fetched data sucssessfully")
+        except Exception as e:
+             print( str(e))
 
+
+    else:
+        continue

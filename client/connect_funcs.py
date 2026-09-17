@@ -40,8 +40,8 @@ def fetch_data(url):
         response_content = response.content
         print(response_content)
         # Print results
-        print('Response code: ', response_code)
-        print('Response content:', response_content)
+        #print('Response code: ', response_code)
+        #print('Response content:', response_content)
     except Exception as e:
         print('An error occurred during the request:', str(e))
 
@@ -97,8 +97,6 @@ def udp_receive():
          data, addr = s.recvfrom(2024)
          print("Got a message")
          decoded_msg = data.decode()
-         if decoded_msg == 'q':
-             exit()
          log_screen(decoded_msg)
          print(decoded_msg, 'from' , addr)
          return decoded_msg, addr[0]
@@ -108,14 +106,17 @@ def udp_receive():
 
 
 
-def compare_tms(ts_received, addr):
+def are_equal(ts_received): #returns False if equal
 
         with open("data.json", "r") as file:
              local_ts =  json.load(file)["timestamp"] 
         if local_ts == ts_received:
             print("Timestamps are same, no need to fetch data from server, continuing listening...")
+            return False 
         else:
-                print(local_ts)
-                fetch_data("http://" + addr + ":8000/data")
-
+            print("Mine: ", local_ts )
+            print("Received: ", ts_received)
+            return True 
+#                print(local_ts)
+#                fetch_data("http://" + addr + ":8000/data")
 
