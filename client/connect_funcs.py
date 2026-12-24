@@ -9,6 +9,7 @@ import requests
 import sys
 import socket
 import time
+import json
 
 # Connect to network
 def connect_wifi(): #without options for now, but they can be added for tui
@@ -39,6 +40,7 @@ def fetch_data(url):
         # Get response content
         response_content = response.content
         print(response_content)
+        return response_content
         # Print results
         #print('Response code: ', response_code)
         #print('Response content:', response_content)
@@ -106,17 +108,41 @@ def udp_receive():
 
 
 
-def are_equal(ts_received): #returns False if equal
+def are_equal(ts_received): #returns True if equal
+# False -> request /data 
+# True -> no request /data
+        try:
+            with open("./data.json", "r") as file:
+             ts_json =  json.load(file)
+             #print(ts_json)
+             local_ts = ts_json.get("timestamp")
+        except ValueError as e:
+            print("Wrote None in local_ts(that means that try block failed to execute)")
+            print(e)
+            local_ts = None
 
-        with open("data.json", "r") as file:
-             local_ts =  json.load(file)["timestamp"] 
-        if local_ts == ts_received:
+        print("Mine: ", local_ts )
+        print("Received: ", ts_received)
+
+
+        if local_ts == int(ts_received):
             print("Timestamps are same, no need to fetch data from server, continuing listening...")
-            return False 
+            return True# -> no request data
+
+        elif local_ts == None: 
+            print("My json file does not have a timestamp")
+            return False# -> request
         else:
-            print("Mine: ", local_ts )
-            print("Received: ", ts_received)
-            return True 
-#                print(local_ts)
-#                fetch_data("http://" + addr + ":8000/data")
+            print("Timestamps are different")
+            return False#-> no request
+
+
+def write_file(response):
+    with open("./data.json", "wb") as f:
+        print("Write was triggerered")
+        #json.dump(response, f )
+        f.write(response)
+
+        print("New data was written")
+
 

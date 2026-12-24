@@ -1,19 +1,48 @@
 {
-     "timestamp": 1789664738,
+     "timestamp": 1798141641,
      "alert_list": [
           {
                "id": 0,
                "affected": [
-                    "116",
-                    "518"
+                    "179"
                ],
-               "title": "Uroczystości i zgromadzenia 17 września – utrudnienia w kursowaniu pojazdów WTP",
-               "url": "https://www.wtp.waw.pl/utrudnienia/2026/09/17/uroczystosci-i-zgromadzenia-17-wrzesnia-utrudnienia-w-kursowaniu-pojazdow-wtp-2/"
+               "title": "Wznowienie funkcjonowania przystanku METRO NATOLIN 02",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/12/23/wznowienie-funkcjonowania-przystanku-metro-natolin-02/"
           },
           {
                "id": 1,
                "affected": [
-                    "100",
+                    "142",
+                    "702",
+                    "N72"
+               ],
+               "title": "Przywrócenie lokalizacji przystanków WĘDKARSKA 01 i 02",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/12/22/przywrocenie-lokalizacji-przystankow-wedkarska-01-i-02/"
+          },
+          {
+               "id": 2,
+               "affected": [
+                    "L41"
+               ],
+               "title": "Przywrócenie podstawowej lokalizacji przystanku AKADEMIJNA 02",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/12/22/przywrocenie-podstawowej-lokalizacji-przystanku-akademijna-02/"
+          },
+          {
+               "id": 3,
+               "affected": [
+                    "129",
+                    "178",
+                    "191",
+                    "401",
+                    "517",
+                    "N45"
+               ],
+               "title": "Zakończenie przebudowy ul. Ryżowej",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/12/21/zakonczenie-przebudowy-ul-ryzowej/"
+          },
+          {
+               "id": 4,
+               "affected": [
                     "102",
                     "103",
                     "104",
@@ -67,7 +96,6 @@
                     "157",
                     "158",
                     "159",
-                    "160",
                     "161",
                     "162",
                     "163",
@@ -78,7 +106,6 @@
                     "168",
                     "169",
                     "170",
-                    "171",
                     "172",
                     "173",
                     "174",
@@ -89,7 +116,6 @@
                     "179",
                     "180",
                     "181",
-                    "182",
                     "183",
                     "184",
                     "185",
@@ -121,7 +147,6 @@
                     "219",
                     "220",
                     "221",
-                    "225",
                     "226",
                     "228",
                     "229",
@@ -132,24 +157,16 @@
                     "249",
                     "250",
                     "251",
-                    "256",
                     "262",
-                    "263",
                     "303",
                     "305",
-                    "308",
                     "311",
                     "314",
                     "317",
-                    "319",
-                    "320",
                     "326",
                     "331",
-                    "332",
                     "338",
-                    "340",
                     "349",
-                    "356",
                     "401",
                     "402",
                     "409",
@@ -208,13 +225,10 @@
                     "743",
                     "750",
                     "755",
-                    "800",
-                    "809",
-                    "815",
                     "817",
                     "900",
+                    "C40",
                     "E-1",
-                    "E-2",
                     "L-1",
                     "L-2",
                     "L-3",
@@ -251,6 +265,7 @@
                     "L39",
                     "L40",
                     "L41",
+                    "L43",
                     "L44",
                     "L45",
                     "L46",
@@ -259,6 +274,7 @@
                     "L53",
                     "L54",
                     "L55",
+                    "L85",
                     "N01",
                     "N02",
                     "N03",
@@ -301,9 +317,6 @@
                     "N88",
                     "N91",
                     "N95",
-                    "Z-4",
-                    "Z-7",
-                    "Z40",
                     "1",
                     "10",
                     "11",
@@ -326,163 +339,79 @@
                     "3",
                     "31",
                     "33",
-                    "36",
                     "4",
                     "6",
                     "7",
-                    "75",
-                    "78",
+                    "76",
                     "9",
-                    "S1",
-                    "S2",
-                    "S3",
-                    "S4",
-                    "S40"
+                    "M"
                ],
-               "title": "Dzień bez Samochodu – bezpłatne przejazdy WTP",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/17/dzien-bez-samochodu-bezplatne-przejazdy-wtp/"
-          },
-          {
-               "id": 2,
-               "affected": [
-                    "4",
-                    "14",
-                    "15",
-                    "16",
-                    "18",
-                    "33",
-                    "36",
-                    "75",
-                    "78",
-                    "128",
-                    "171",
-                    "175",
-                    "N32",
-                    "N35",
-                    "N38",
-                    "N42",
-                    "N85",
-                    "N88",
-                    "Z-4"
-               ],
-               "title": "Wyłączenie ruchu tramwajowego w ul. Marszałkowskiej",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/16/wylaczenie-ruchu-tramwajowego-w-ul-marszalkowskiej/"
-          },
-          {
-               "id": 3,
-               "affected": [
-                    "14",
-                    "17",
-                    "19",
-                    "33",
-                    "174"
-               ],
-               "title": "Zakończenie remontu torowiska w Al. Niepodległości",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/11/zakonczenie-remontu-torowiska-w-al-nbspniepodleglosci/"
-          },
-          {
-               "id": 4,
-               "affected": [
-                    "7",
-                    "22",
-                    "25"
-               ],
-               "title": "Wyłączenia ruchu tramwajowego w Al. Zielenieckiej",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/11/wylaczenia-ruchu-tramwajowego-w-al-zielenieckiej/"
+               "title": "Zmiany w funkcjonowaniu WTP w okresie świąteczno-noworocznym",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/12/21/zmiany-w-funkcjonowaniu-wtp-w-okresie-swiateczno-noworocznym/"
           },
           {
                "id": 5,
                "affected": [
-                    "102",
-                    "123",
-                    "173",
-                    "202"
+                    "197",
+                    "201"
                ],
-               "title": "Remont ul. Bliskiej",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/08/remont-ul-bliskiej/"
+               "title": "Przywrócenie podstawowej lokalizacji Księcia Bolesława 02",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/12/21/przywrocenie-podstawowej-lokalizacji-ksiecia-boleslawa-02/"
           },
           {
                "id": 6,
                "affected": [
-                    "123",
-                    "125",
-                    "141",
-                    "142",
-                    "143",
-                    "145",
+                    "136",
                     "148",
-                    "173",
-                    "183",
-                    "188",
-                    "521",
-                    "523",
-                    "702",
-                    "704",
-                    "720",
-                    "722",
-                    "730",
-                    "N03",
-                    "N24"
+                    "163",
+                    "179",
+                    "185",
+                    "192",
+                    "503"
                ],
-               "title": "Remont nawierzchni Ronda Wiatraczna",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/03/remont-nawierzchni-ronda-wiatraczna/"
+               "title": "Zakończenie przebudowy przystanku Metro Imielin 02",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/12/21/zakonczenie-przebudowy-przystanku-metro-imielin-02/"
           },
           {
                "id": 7,
                "affected": [
-                    "130",
-                    "165",
-                    "218",
-                    "331",
-                    "709",
-                    "727",
-                    "729"
+                    "140",
+                    "240",
+                    "738",
+                    "L44",
+                    "L45",
+                    "N61"
                ],
-               "title": "Remont torowiska w ul. Puławskiej – etap III",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/08/28/remont-torowiska-w-ul-pulawskiej-etap-iii/"
+               "title": "Stała zmiana lokalizacji przystanku SŁONECZNA 01 w Markach ",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/12/18/stala-zmiana-lokalizacji-przystanku-sloneczna-01-w-markach/"
           },
           {
                "id": 8,
                "affected": [
-                    "L16",
-                    "L55"
+                    "136",
+                    "154",
+                    "157",
+                    "172",
+                    "184",
+                    "186",
+                    "191",
+                    "208",
+                    "414",
+                    "N01",
+                    "N38",
+                    "N43",
+                    "N88"
                ],
-               "title": "Muzyczne Pożegnanie Lata w Konstancinie-Jeziornie",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/17/muzyczne-pozegnanie-lata-w-konstancinie-jeziornie/"
+               "title": "Kolejny etap budowy trasy tramwajowej w ul. Bitwy Warszawskiej 1920 r",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/12/16/kolejny-etapbudowy-trasy-tramwajowej-w-ul-bitwy-warszawskiej-1920-r/"
           },
           {
                "id": 9,
                "affected": [
-                    "136",
-                    "179",
-                    "715",
-                    "737",
-                    "N01",
-                    "N03",
-                    "N34",
-                    "N37"
+                    "138"
                ],
-               "title": "Remont Alei KEN",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/17/remont-alei-ken/"
-          },
-          {
-               "id": 10,
-               "affected": [
-                    "127",
-                    "154",
-                    "158",
-                    "159",
-                    "172",
-                    "182",
-                    "184",
-                    "187",
-                    "517",
-                    "523",
-                    "717",
-                    "817"
-               ],
-               "title": "Czasowa zmiana lokalizacji przystanku DW. ZACHODNI 01",
-               "url": "https://www.wtp.waw.pl/zmiany/2026/09/16/tymczasowa-zmiana-lokalizacji-przystanku-dw-zachodni-01/"
+               "title": "Koniec remontu nawierzchni jezdni ul. Madalińskiego",
+               "url": "https://www.wtp.waw.pl/zmiany/2026/12/16/koniec-remontu-nawierzchni-jezdni-ul-madalinskiego/"
           }
      ]
 }

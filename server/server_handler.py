@@ -36,6 +36,7 @@ class MyHandler(BaseHTTPRequestHandler):
                 body= json.load(file)
 
             response_body = json.dumps(body).encode("utf-8")
+            #response_body = file.read()
 
             self.send_response(200)
             self.send_header("Content-Type", "application/json")

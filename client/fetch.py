@@ -1,4 +1,5 @@
-from connect_funcs import connect_wifi, fetch_data , log_screen, udp_receive,  are_equal
+from connect_funcs import connect_wifi, fetch_data , log_screen, udp_receive,  are_equal, write_file
+
 import wifi_data
 
 
@@ -20,11 +21,13 @@ finally:
 
 while True:
     received_msg, addr = udp_receive()
-    if are_equal(received_msg):
+    if are_equal(received_msg) == False:
         try:
             print("Starting to fetch data")
-            fetch_data("http://" + addr + ":8000/data")
+            resp = fetch_data("http://" + addr + ":8000/data")
             print("Fetched data sucssessfully")
+            write_file(resp)
+
         except Exception as e:
              print( str(e))
 
