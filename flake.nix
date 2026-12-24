@@ -3,9 +3,13 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    micro-gui = {
+      url = "github:peterhinch/micropython-micro-gui";
+      flake = false;
+    };
   };
 
-  outputs = { self , nixpkgs ,... }: let
+  outputs = { self , nixpkgs, micro-gui,... }: let
     # system should match the system you are running on
     system = "x86_64-linux";
 
@@ -39,6 +43,7 @@
 
 
       ];
+      MICRO_GUI_SRC = "${micro-gui}";
 
       shellHook = ''
       echo "Welcome  to dev enviroment for python + micropython "

@@ -1,5 +1,21 @@
 {
   "nodes": {
+    "micro-gui": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796062794,
+        "narHash": "sha256-8SjEuEc7LQSLwrghjFdJY2CheV+OxVYernc66HWJhag=",
+        "owner": "peterhinch",
+        "repo": "micropython-micro-gui",
+        "rev": "0d2e07f2a971b6bbef68cae8593653286783ce83",
+        "type": "github"
+      },
+      "original": {
+        "owner": "peterhinch",
+        "repo": "micropython-micro-gui",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1783389287,
@@ -18,6 +34,7 @@
     },
     "root": {
       "inputs": {
+        "micro-gui": "micro-gui",
         "nixpkgs": "nixpkgs"
       }
     }

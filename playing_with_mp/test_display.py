@@ -25,6 +25,7 @@ oled.text("Hello World!", 0, 0)
 oled.text("OLED Display", 0, 20)
 oled.text("with MicroPython", 0, 40)
 oled.contrast(255)
+
 oled.show()
 
 

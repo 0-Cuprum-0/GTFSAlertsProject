@@ -25,8 +25,10 @@ IN_NIX_SHELL='impure'
 export IN_NIX_SHELL
 LD='ld'
 export LD
-LINENO='76'
+LINENO='79'
 MACHTYPE='x86_64-pc-linux-gnu'
+MICRO_GUI_SRC='/nix/store/g5qvfhaw3m1jdx8hlfnnfzxan93pwrp4-source'
+export MICRO_GUI_SRC
 NIX_BINTOOLS='/nix/store/z4zcd87nx2hrsdayd0vl2mx5ncj3ikd8-binutils-wrapper-2.46'
 export NIX_BINTOOLS
 NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
@@ -37,7 +39,7 @@ NIX_CC='/nix/store/xcnqqnhw9hb4j5rjgds2yjryi8qki5f3-gcc-wrapper-15.2.0'
 export NIX_CC
 NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
 export NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
-NIX_CFLAGS_COMPILE=' -frandom-seed=svn4v4mcf3 -isystem /nix/store/l9k0anq0z7zz81zcwy035jfwap9ga6rl-python3-3.13.13/include -isystem /nix/store/fd20lrzm47ddy2h8jrjzf74hik64v1vy-python3-3.13.13-env/include -isystem /nix/store/l9k0anq0z7zz81zcwy035jfwap9ga6rl-python3-3.13.13/include -isystem /nix/store/fd20lrzm47ddy2h8jrjzf74hik64v1vy-python3-3.13.13-env/include'
+NIX_CFLAGS_COMPILE=' -frandom-seed=qa8py0x19g -isystem /nix/store/l9k0anq0z7zz81zcwy035jfwap9ga6rl-python3-3.13.13/include -isystem /nix/store/fd20lrzm47ddy2h8jrjzf74hik64v1vy-python3-3.13.13-env/include -isystem /nix/store/l9k0anq0z7zz81zcwy035jfwap9ga6rl-python3-3.13.13/include -isystem /nix/store/fd20lrzm47ddy2h8jrjzf74hik64v1vy-python3-3.13.13-env/include'
 export NIX_CFLAGS_COMPILE
 NIX_ENFORCE_NO_NATIVE='1'
 export NIX_ENFORCE_NO_NATIVE

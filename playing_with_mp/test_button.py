@@ -39,13 +39,13 @@ for i in range (100):
     oled.fill(0)
 
     if pin.value() == 0:
-        print("Pressed!")
-        oled.text("Pressed!", 0, 20)
+        print("MARCELINKA!")
+        oled.text("MARCELINKA!", 0, 20)
 
         led.value(1)
     else:
-        print("Not pressed!")
-        oled.text("Not pressed!", 0, 20)
+        print("Who is my cool GF?")
+        oled.text("Who is my cool GF?", 0, 20)
 
         led.value(0)
 
